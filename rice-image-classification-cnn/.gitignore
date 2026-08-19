@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Data, model artifacts, and local outputs
+data/
+Rice_Image_Dataset/
+*.h5
+*.keras
+*.ckpt
+checkpoints/
+outputs/
+
+# OS files
+.DS_Store

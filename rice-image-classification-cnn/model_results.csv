@@ -1,0 +1,7 @@
+,parameters,optimizer,batch_size,epochs,final_train_accuracy,final_train_loss,final_val_accuracy,final_val_loss,best_epoch,best_val_accuracy,best_val_loss,test_accuracy,test_loss
+base_model,5765,Adam,32,20,0.9637,0.1121,0.9664,0.1137,20,0.9664,0.1137,0.9649,0.117
+model_2,37605,Adam,32,20,0.9934,0.0213,0.9955,0.0129,14,0.9973,0.0097,0.9956,0.0129
+model_3,38117,Adam,32,10,0.9943,0.0169,0.4155,5.9928,3,0.7083,0.8644,0.4126,6.0066
+model_4,38117,Adam,32,10,0.9959,0.0152,0.7392,1.3484,8,0.8931,0.2997,0.7242,1.3469
+model_5,38117,Adam,32,10,0.994,0.0188,0.8437,0.5406,10,0.8437,0.5406,0.8445,0.5827
+model_6_vgg,304165,Adam,32,10,0.9914,0.0269,0.9979,0.0061,5,0.9981,0.0064,0.9964,0.0108
